@@ -131,9 +131,36 @@ Contributed to the development and localization of Shopify storefronts serving m
 
 ---
 
-## 📸 Project Screenshots
+## 📸 Project Visuals
 
-Screenshots of selected project interfaces will be added here.
+The images below are selected visual assets served by each live storefront. They illustrate the products and visual direction of the websites; they are not screenshots of private development work.
+
+### 1. Kitab Markaz — Pakistan
+
+<p align="center">
+  <a href="https://kitabmarkaz.shop/">
+    <img src="https://kitabmarkaz.shop/cdn/shop/files/Muhammad_His_Life_Based_on_the_Earliest_Sources.webp?v=1773832876&width=533" alt="A featured book displayed on the Kitab Markaz storefront" width="420" />
+  </a>
+</p>
+<p align="center"><a href="https://kitabmarkaz.shop/">Visit Kitab Markaz</a></p>
+
+### 2. ABRA Store Furniture — Malta
+
+<p align="center">
+  <a href="https://abra.com.mt/">
+    <img src="https://www.abra.com.mt/cdn/shop/files/05_CEO_20x11_crop_center.jpg?v=1727373808" alt="Furniture and workspace visual from the ABRA storefront" width="640" />
+  </a>
+</p>
+<p align="center"><a href="https://abra.com.mt/">Visit ABRA Store</a></p>
+
+### 3. Name-a-Star Network
+
+<p align="center">
+  <a href="https://star-naming.in/">
+    <img src="https://star-naming.in/cdn/shop/files/Name-a-Star_Supernova.webp?v=1752242360&width=500" alt="Supernova star-naming gift visual from the Name-a-Star storefront" width="420" />
+  </a>
+</p>
+<p align="center"><a href="https://star-naming.in/">Visit Name-a-Star</a></p>
 
 ---
 
