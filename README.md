@@ -148,7 +148,7 @@ The images below are selected visual assets served by each live storefront. They
 
 <p align="center">
   <a href="https://abra.com.mt/">
-    <img src="https://www.abra.com.mt/cdn/shop/files/05_CEO_20x11_crop_center.jpg?v=1727373808" alt="Furniture and workspace visual from the ABRA storefront" width="640" />
+    <img src="https://www.abra.com.mt/cdn/shop/files/05_CEO_2047x1163_crop_center.jpg?v=1727373808" alt="Furniture and workspace visual from the ABRA storefront" width="640" />
   </a>
 </p>
 <p align="center"><a href="https://abra.com.mt/">Visit ABRA Store</a></p>
